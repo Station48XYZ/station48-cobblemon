@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "1AYwVfn9",
       "slug": "cobblemon-move-tutor",
-      "versionId": "7ONWhkzZ",
-      "versionNumber": "1.6.0",
-      "filename": "cobblemon-move-tutor-neoforge-1.6.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/1AYwVfn9/versions/7ONWhkzZ/cobblemon-move-tutor-neoforge-1.6.0.jar",
-      "sha1": "7b6434a33a798deb81f7b7fb8d8473e011ad5562",
-      "sha512": "de12acfaacd98dc14be99a5d3588b459e974dbacc9328bbcce9b8580092b11c27c02c475a33516fa3f1c4353ee657e84eb392ab3c9afb483f4c0f0a72f718141",
-      "fileSize": 247778
+      "versionId": "ZEgjWFQi",
+      "versionNumber": "1.7.0",
+      "filename": "cobblemon-move-tutor-neoforge-1.7.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1AYwVfn9/versions/ZEgjWFQi/cobblemon-move-tutor-neoforge-1.7.0.jar",
+      "sha1": "e115238e5d11d0bcd68c33e791bdc22a24ad60a7",
+      "sha512": "c1330ef293d64215f6e2dc23b8e557f74a00fa7ec429fa8bae3b8961a8dff3a64381ae137a85e0e52f0c8d94bcacaf48ae3ff2378f81cf48db7b3e01f610594c",
+      "fileSize": 247823
     }
   },
   "dependents": [],

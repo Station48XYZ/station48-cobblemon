@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "ItE0111C",
       "slug": "cobblemon-tablet",
-      "versionId": "hQZqkENK",
-      "versionNumber": "1.4.0",
-      "filename": "cobblemon-tablet-neoforge-1.4.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/ItE0111C/versions/hQZqkENK/cobblemon-tablet-neoforge-1.4.0.jar",
-      "sha1": "97ce219084b4bb3245831944912e39745e9a1fbc",
-      "sha512": "ec7f45c99b6c83db1c0a58801b68b57b58055b14b83efab44cc95bf11d4735fc67cad6943b7402c7b26ff97a033ae6be2c5e54ad5e72c085f027daca393d8dc8",
-      "fileSize": 32536
+      "versionId": "aUmQFyo5",
+      "versionNumber": "1.5.0",
+      "filename": "cobblemon-tablet-neoforge-1.5.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ItE0111C/versions/aUmQFyo5/cobblemon-tablet-neoforge-1.5.0.jar",
+      "sha1": "73a1db5f9232c63846027f15ebaed9cd1db357b7",
+      "sha512": "29aab339a718a2453a4f762466d856ba955f7f79adcd2bfb532ffca9e99d889697d3ae94abd7f5c6d4d1c9aca2a607b238e64b032fc85d40403d80b2a306358e",
+      "fileSize": 32545
     }
   },
   "dependents": [],

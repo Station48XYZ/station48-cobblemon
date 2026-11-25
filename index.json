@@ -17,6 +17,10 @@
       "sha1": "9fb8a60676477d8bd76020eaae5e9e8e0d6b4fb4"
     },
     {
+      "path": "content/mods/allthemons-x-mega-showdown-legacy.json",
+      "sha1": "0ae70765d00f8c31a73cbf0af087cd8ed06aa110"
+    },
+    {
       "path": "content/mods/almanac.json",
       "sha1": "981feb8d496919d4f33e977c1b2665fb97fd502d"
     },
@@ -30,7 +34,11 @@
     },
     {
       "path": "content/mods/architectury-api.json",
-      "sha1": "0a884ad6f42900029fa674d4658709f40c968e2f"
+      "sha1": "5897a78004300f277a7b48f8066c060996e0d368"
+    },
+    {
+      "path": "content/mods/asymmetric-battles-api.json",
+      "sha1": "cd0618ffb3417fa3185fb22867972ea8d01fea9f"
     },
     {
       "path": "content/mods/azimuth-api.json",
@@ -78,7 +86,7 @@
     },
     {
       "path": "content/mods/catch-rate-display.json",
-      "sha1": "f7e5f0d54320b938f1b43f47ae313cb03d00f5fd"
+      "sha1": "9b0fa71900da032510e91553a6f0e1c6655ca2e5"
     },
     {
       "path": "content/mods/chefs-delight.json",
@@ -86,7 +94,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "cda87f663ae5afe993d5e791337a7d80ab894cd4"
+      "sha1": "a1588c28f529b463ac0cba4d85b9a10e3942390a"
     },
     {
       "path": "content/mods/clumps.json",
@@ -94,15 +102,15 @@
     },
     {
       "path": "content/mods/cobblemon-breathers.json",
-      "sha1": "b178ef72565563b59a8798ab2793bff689d84267"
+      "sha1": "28c95aae00e0e1e19bdfb1297d0f3e2616c50642"
     },
     {
       "path": "content/mods/cobblemon-capture-xp.json",
-      "sha1": "ea255a10a5af33ea3bc258c02b29c08a4d1277a2"
+      "sha1": "a8b1d2bc3dc10d9d4b4545503ecf6ab9397a35b9"
     },
     {
       "path": "content/mods/cobblemon-escape-rope.json",
-      "sha1": "ea1ec409db88fd0c303880288f3b3c38aaf7f318"
+      "sha1": "721b051fe10a4178cb3826ac07b27be18faf1065"
     },
     {
       "path": "content/mods/cobblemon-firework-capsules.json",
@@ -114,15 +122,15 @@
     },
     {
       "path": "content/mods/cobblemon-mega-showdown.json",
-      "sha1": "2480bd9a85303482e8132e9cf09309c8a1337b65"
+      "sha1": "8d24b2151067dde51e2214ae545102a71e2305f8"
     },
     {
       "path": "content/mods/cobblemon-move-tutor.json",
-      "sha1": "46e7a7b27dc5aa24c11a59231914b1ff0db9748e"
+      "sha1": "5ad6e1e219994bb9a2127d92504cf854e9564363"
     },
     {
       "path": "content/mods/cobblemon-poke-power.json",
-      "sha1": "a267be31b6218d896da056a666b5b73ffb1cf862"
+      "sha1": "35ebb95ce191b0a85b2daf2fd9579f7cef804882"
     },
     {
       "path": "content/mods/cobblemon-pokenav.json",
@@ -130,35 +138,35 @@
     },
     {
       "path": "content/mods/cobblemon-pokestops.json",
-      "sha1": "743466871ff1cc6accbc8777c00c021a4ec17ae3"
+      "sha1": "ac97a168fada1c29420e4df00c6d3b11e0ab790c"
     },
     {
       "path": "content/mods/cobblemon-tablet.json",
-      "sha1": "f02d36cb20e07601beedda895056071b9d9be4e1"
+      "sha1": "0e73127a801f243a1e4b9543989ee09bf5421f9f"
     },
     {
       "path": "content/mods/cobblemon-tim-core.json",
-      "sha1": "a5a3dbf9b57963abf2a5d2ceae250ab5b3551189"
+      "sha1": "da60e7af5599f94844d7899d3a7faba58f87020d"
     },
     {
       "path": "content/mods/cobblemon-torchmaster-fix.json",
-      "sha1": "5a599367c250dc3afffe123d287af2853b305b77"
+      "sha1": "d38761afeda107616204145665de8fe76430f684"
     },
     {
       "path": "content/mods/cobblemon.json",
-      "sha1": "dbd555898c6e5839792a04533537501ccbe4b679"
+      "sha1": "42e0d777b10eabbfa8b3fd88744372e241f5722a"
     },
     {
       "path": "content/mods/cobblemonraiddens.json",
-      "sha1": "9e3fe557b6a3b2a8449670f02759fedf52522696"
+      "sha1": "f8ba53aea6d40ce23097b52209547e3602de47d7"
     },
     {
       "path": "content/mods/cobblesafari.json",
-      "sha1": "99c0561a2834e8415ef9e1db018164c590716585"
+      "sha1": "908000bf5f6d8ccc6238692712e2e13d503ba145"
     },
     {
       "path": "content/mods/cobbreeding.json",
-      "sha1": "8734bb28e16218e93d0020eba473d01f5d03de25"
+      "sha1": "28a1930444d8dc7c25043fc24a0718709002da53"
     },
     {
       "path": "content/mods/colorwheel-patcher.json",
@@ -234,7 +242,7 @@
     },
     {
       "path": "content/mods/create-encapsulated.json",
-      "sha1": "65730a4cbf6fb7aed70227a489727c10d3e0aa9e"
+      "sha1": "c73d2ff21b352ff74a85284be8f6f318c252abbc"
     },
     {
       "path": "content/mods/create-enchantment-industry.json",
@@ -278,7 +286,7 @@
     },
     {
       "path": "content/mods/create-world-of-colors.json",
-      "sha1": "e839797f88be23552c961ac074b804938a9a902f"
+      "sha1": "374a89e24508c59f983510e5765f80a483b4d1a5"
     },
     {
       "path": "content/mods/create.json",
@@ -294,7 +302,7 @@
     },
     {
       "path": "content/mods/custom-gateways.json",
-      "sha1": "6947fc9a5badf6ba117c187421cf583d586d3775"
+      "sha1": "02e5c9222649ce22053771d0c18073853df93adb"
     },
     {
       "path": "content/mods/data-anchor.json",
@@ -306,7 +314,7 @@
     },
     {
       "path": "content/mods/default-server-listings.json",
-      "sha1": "8292dc2d55e085d45c8a180641d411ae8d4818ca"
+      "sha1": "f848fe2733629861e0a394ccf4a60ad4a60247c0"
     },
     {
       "path": "content/mods/deployer.json",
@@ -550,7 +558,7 @@
     },
     {
       "path": "content/mods/matthiesen-core.json",
-      "sha1": "173ba5cf1c42f859902eae92ca8813cc433fe260"
+      "sha1": "e3162c8bda7af9146029733811eade352bf58cb8"
     },
     {
       "path": "content/mods/melody.json",
@@ -562,7 +570,7 @@
     },
     {
       "path": "content/mods/more-cobblemon-tweaks.json",
-      "sha1": "8aca5406f27ff14fcba204fb291318623d4d35f7"
+      "sha1": "0a21cda2fd91b083f46cae53ecc3b7df44c2ac43"
     },
     {
       "path": "content/mods/natures-compass.json",
@@ -785,12 +793,8 @@
       "sha1": "e4196a3e215ca26dec0581681856ab24b4175178"
     },
     {
-      "path": "content/resourcepacks/allthemons-x-mega-showdown-legacy.json",
-      "sha1": "241a99de5ca9b8834142f6a07e9c5addcf2e782a"
-    },
-    {
       "path": "content/resourcepacks/azoth-cobblemon-minimap-icons.json",
-      "sha1": "c0007ca302b89c36578db3f342a8afa1592f9815"
+      "sha1": "18e775c47ce0c25b5f56a46c8e8010fc56345db1"
     },
     {
       "path": "content/resourcepacks/cobblemon-interface-modded.json",

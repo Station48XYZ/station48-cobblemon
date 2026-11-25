@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "TQjpFpQk",
       "slug": "create-encapsulated",
-      "versionId": "UGU7yvdZ",
-      "versionNumber": "1.1.2",
-      "filename": "create_encapsulated-1.1.2+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/TQjpFpQk/versions/UGU7yvdZ/create_encapsulated-1.1.2%2B1.21.1.jar",
-      "sha1": "2cdc0a7f00c155875f2366e766589b536bc5b586",
-      "sha512": "ae7a461db467592a0218cebf145210a979d401a10dce1e0e572c59b2c5884a140d2cf5ff7f8caf311b937a5903d793b580d54ba9e708b8c41bb20405363409af",
-      "fileSize": 452629
+      "versionId": "5CP6xKDs",
+      "versionNumber": "1.1.3",
+      "filename": "create_encapsulated-1.1.3+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/TQjpFpQk/versions/5CP6xKDs/create_encapsulated-1.1.3%2B1.21.1.jar",
+      "sha1": "d9eb48774a34c9d4fcd131c8ca57287491a8d4e3",
+      "sha512": "08ed4ab65d19cfc4d7f0f5d89df394b9bca96276da9e76219990c090d770f5b4dc6b984aac2f6967972cb7196f9ebe9b9a295b383cef3a6a8e22089b4b8ed2da",
+      "fileSize": 452636
     }
   },
   "dependents": [],

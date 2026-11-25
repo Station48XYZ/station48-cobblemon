@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "qYjawZd1",
       "slug": "azoth-cobblemon-minimap-icons",
-      "versionId": "8hDNDLnh",
-      "versionNumber": "1.8.0",
-      "filename": "AZOTH_Xaeros_Icons_1.8.zip",
-      "downloadUrl": "https://cdn.modrinth.com/data/qYjawZd1/versions/8hDNDLnh/AZOTH_Xaeros_Icons_1.8.zip",
-      "sha1": "5111614bec08247fd5d46d67cf4bb79e48f03c78",
-      "sha512": "76848b493b7f881d16a8cc00aa82cb81e42b917f3d3387cd6fd3807daf3eedf57f6dc519b14ce191195020d05c01c115afdc61b11b95f0d9149170adb6295cd7",
-      "fileSize": 4616732
+      "versionId": "QpmwTwJw",
+      "versionNumber": "1.8.3-X",
+      "filename": "AZOTH_Xaeros_Icons_Cobblemon-1.8.3.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/qYjawZd1/versions/QpmwTwJw/AZOTH_Xaeros_Icons_Cobblemon-1.8.3.zip",
+      "sha1": "3fc24ce17bcb69e6a0dd6e1e3d6b982f243fdecf",
+      "sha512": "424de5c2b98a42799c0779cec00d8eeb8fdfc5bbc9e77ccefba987e7b2358bc55fba9911148b9979db4881dc499a0e0db65f853d82a71d9989c437fb843c496a",
+      "fileSize": 4634801
     }
   },
   "dependents": [],

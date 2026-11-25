@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "ygfdaKqd",
       "slug": "cobblemon-escape-rope",
-      "versionId": "jNlcwt9S",
-      "versionNumber": "1.6.0",
-      "filename": "cobblemon-escape-rope-neoforge-1.6.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/ygfdaKqd/versions/jNlcwt9S/cobblemon-escape-rope-neoforge-1.6.0.jar",
-      "sha1": "4f43748bdaaf13e14bd786647e75927824073ba2",
-      "sha512": "08345adf67a56b01184d64f86c037cae5dc22b270d7daf2d9710ee99d5659f34c0170c05184097b3b7ee4fdf99321c411699f70c366a58f55212cb057748b0cc",
-      "fileSize": 47172
+      "versionId": "vTBrNzMC",
+      "versionNumber": "1.7.0",
+      "filename": "cobblemon-escape-rope-neoforge-1.7.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ygfdaKqd/versions/vTBrNzMC/cobblemon-escape-rope-neoforge-1.7.0.jar",
+      "sha1": "25ef503fba055e220bfadd91ab6ab82b5b6795bd",
+      "sha512": "c647c668795d8699b6d4161292f6a714954a62c823d4ef521a578bf487347d674385391e52e5002e272ac1766838740d6882713b13a344599a74d8eefd4996eb",
+      "fileSize": 47202
     }
   },
   "dependents": [],

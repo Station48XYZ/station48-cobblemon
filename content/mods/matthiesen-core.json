@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "sqEZOmQo",
       "slug": "matthiesen-core",
-      "versionId": "U24fxwu6",
-      "versionNumber": "1.3.5",
-      "filename": "matthiesen-core-neoforge-1.3.5.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/sqEZOmQo/versions/U24fxwu6/matthiesen-core-neoforge-1.3.5.jar",
-      "sha1": "110281d0770b26f35dabb6153f9edca6a0449656",
-      "sha512": "999a55fc0617050e7a7c0ccd8f04cb952b52f44b7f3c1b00f2c77edf5a6e190d75b4d45ebceb6cb38fb81e03fb77f41ba3a3fce4a39867b2352d07efb9269b4a",
-      "fileSize": 638787
+      "versionId": "okLAwD2I",
+      "versionNumber": "2.0.2",
+      "filename": "matthiesen-core-neoforge-2.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/sqEZOmQo/versions/okLAwD2I/matthiesen-core-neoforge-2.0.2.jar",
+      "sha1": "a1836970bf1ba0908737be29752de4f994fd45a1",
+      "sha512": "7080c05bb5ad17b484c5eb9462d88e304781d2b741ac5ee010c6d802c7d3afdf989ac01d739ac66975056c107b54db1132ee1437c3bed5e7ed56c167e03140f7",
+      "fileSize": 677478
     }
   },
   "dependents": [

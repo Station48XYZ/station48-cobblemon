@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "p03qyoEL",
       "slug": "custom-gateways",
-      "versionId": "XhkDM0mx",
-      "versionNumber": "1.1.0",
-      "filename": "custom-gateways-neoforge-1.1.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/p03qyoEL/versions/XhkDM0mx/custom-gateways-neoforge-1.1.0.jar",
-      "sha1": "1c7d520d08c844f38575d40a8e41ae50417e0b56",
-      "sha512": "01091939c27b2076ede13afcbe7554ddfa0cb12d6ee62bdaec46a38ae96aa2cb180ac70d7af3456b2f661102bf2c68fe83e52cd445ca423467b3c6628b907428",
-      "fileSize": 433016
+      "versionId": "uQSiJG6N",
+      "versionNumber": "1.2.0",
+      "filename": "custom-gateways-neoforge-1.2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/p03qyoEL/versions/uQSiJG6N/custom-gateways-neoforge-1.2.0.jar",
+      "sha1": "87fe9d15e628ea54b0089c1ebd0290863d3e246e",
+      "sha512": "e9815a4f7fad8be26026fc155f09c448e872451cb3fe5a11a640c5d63cecd65ed07090b2734f1d6815f71eb3dc693b7fa608db4e320c343ae7d1b9930f8bac95",
+      "fileSize": 433071
     }
   },
   "dependents": [],

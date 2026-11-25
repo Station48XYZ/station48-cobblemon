@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "FUP9FqO6",
       "slug": "cobblemon-breathers",
-      "versionId": "6mFFKLL4",
-      "versionNumber": "1.6.0",
-      "filename": "cobblemon-breathers-neoforge-1.6.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/FUP9FqO6/versions/6mFFKLL4/cobblemon-breathers-neoforge-1.6.0.jar",
-      "sha1": "9e19b3921bdb810b8fd65d16077def679c87a094",
-      "sha512": "d1feffea07091cd73d184e9b60f9fce1ab9a3cd752fa04552dbf6156b0ad932529a3598568e957a72997800c93cef39ddd6e984bc38775faea9ffdf6a5036bf2",
-      "fileSize": 74765
+      "versionId": "mGBxvD5y",
+      "versionNumber": "1.7.0",
+      "filename": "cobblemon-breathers-neoforge-1.7.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/FUP9FqO6/versions/mGBxvD5y/cobblemon-breathers-neoforge-1.7.0.jar",
+      "sha1": "b4716f90936ef907ce0b19a59ab3d473c4aa8f09",
+      "sha512": "7d3eb17bc1554ebe9d01e88cc9db5d8c03d5a39767d1ed9f6df78ab956fc3c083ff193ab5e93389e9092902fc2472416aea05ab379fb6ac515dd8517635850f6",
+      "fileSize": 74762
     }
   },
   "dependents": [],

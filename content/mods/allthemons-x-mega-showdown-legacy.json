@@ -1,0 +1,23 @@
+{
+  "name": "AllTheMons x Mega Showdown",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "odZZdRCE",
+      "slug": "allthemons-x-mega-showdown-legacy",
+      "versionId": "qCn31XSy",
+      "versionNumber": "v5.0",
+      "filename": "ATM x MSD [v5.0].jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/odZZdRCE/versions/qCn31XSy/ATM%20x%20MSD%20%5Bv5.0%5D.jar",
+      "sha1": "2754d532220f03fddafa07fef6888a938b0ead65",
+      "sha512": "11d73724529180ab7a2b4986cb3fe1f587ae59243b05d6349063c3e6b63a89744d28f6dacdae17462db403eb6a6b8540ec384ea12472c4c308800f808d951095",
+      "fileSize": 7745957
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

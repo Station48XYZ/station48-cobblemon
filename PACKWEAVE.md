@@ -1,6 +1,6 @@
 # Station48 Cobblemon 2.0.0
 
-**Minecraft 1.21.1 · NeoForge 21.1.262**, 196 mods, 5 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.262**, 198 mods, 4 resource packs, 1 shader
 
 ## Contents
 
@@ -10,13 +10,14 @@
 - [Accessories Compatibility Layer](https://modrinth.com/project/accessories-compat-layer) `0.1.12`
 - [AddonsLib](https://modrinth.com/project/addonslib) `1.21.1-1.14`
 - [Advanced Loot Info (ALI)](https://modrinth.com/project/advanced-loot-info) `1.21.1-1.12.0`
-- [AllTheMons x Mega Showdown](https://modrinth.com/project/allthemons-x-mega-showdown-legacy) `v4.0`
+- [AllTheMons x Mega Showdown](https://modrinth.com/project/allthemons-x-mega-showdown-legacy) `v5.0`
 - [Almanac](https://modrinth.com/project/almanac) `1.5.2`
 - [Ambient Environment](https://modrinth.com/project/ambient-environment) `18.0.0.2`
 - [AppleSkin](https://modrinth.com/project/appleskin) `3.0.9+mc1.21`
 - [Architectury API](https://modrinth.com/project/architectury-api) `13.0.11+neoforge`
+- [Asymmetric Battles API](https://modrinth.com/project/asymmetric-battles-api) `1.4.2+1.21.1`
 - [Azimuth API](https://modrinth.com/project/azimuth-api) `1.4.9`
-- [AZOTH Cobblemon Minimap Icons](https://modrinth.com/project/azoth-cobblemon-minimap-icons) `1.8.0`
+- [AZOTH Cobblemon Minimap Icons](https://modrinth.com/project/azoth-cobblemon-minimap-icons) `1.8.3-X`
 - [Bad Wither No Cookie - Reloaded](https://modrinth.com/project/bad-wither-no-cookie) `3.20.4`
 - [Balm](https://modrinth.com/project/balm) `21.0.65+neoforge-1.21.1`
 - [Better Advancements](https://modrinth.com/project/better-advancements) `0.4.3.21`
@@ -28,26 +29,26 @@
 - [Chef's Delight - Farmer's Delight Villagers](https://modrinth.com/project/chefs-delight) `1.0.5`
 - [Cloth Config API](https://modrinth.com/project/cloth-config) `15.0.140+neoforge`
 - [Clumps](https://modrinth.com/project/clumps) `19.0.0.1`
-- [Cobblemon](https://modrinth.com/project/cobblemon) `1.8.1`
-- [Cobblemon Breathers](https://modrinth.com/project/cobblemon-breathers) `1.6.0`
-- [Cobblemon Capture XP](https://modrinth.com/project/cobblemon-capture-xp) `1.8.1-neoforge-1.3.0`
-- [Cobblemon Catch Rate Display](https://modrinth.com/project/catch-rate-display) `2.12.3+neoforge`
-- [Cobblemon Escape Rope](https://modrinth.com/project/cobblemon-escape-rope) `1.6.0`
+- [Cobblemon](https://modrinth.com/project/cobblemon) `1.8.4NF`
+- [Cobblemon Breathers](https://modrinth.com/project/cobblemon-breathers) `1.7.0`
+- [Cobblemon Capture XP](https://modrinth.com/project/cobblemon-capture-xp) `1.8.4-neoforge-1.3.0`
+- [Cobblemon Catch Rate Display](https://modrinth.com/project/catch-rate-display) `2.12.4+neoforge`
+- [Cobblemon Escape Rope](https://modrinth.com/project/cobblemon-escape-rope) `1.7.0`
 - [Cobblemon Firework Capsules](https://modrinth.com/project/cobblemon-firework-capsules) `2.2.0+1.21.1`
 - [Cobblemon Integrations](https://modrinth.com/project/cobblemon-integrations) `1.1.8`
 - [Cobblemon Interface](https://modrinth.com/project/cobblemon-interface) `1.6.0`
 - [Cobblemon Interface: Modded](https://modrinth.com/project/cobblemon-interface-modded) `1.9.4`
-- [Cobblemon Move Tutor](https://modrinth.com/project/cobblemon-move-tutor) `1.6.0`
-- [Cobblemon Poke Power](https://modrinth.com/project/cobblemon-poke-power) `1.3.0`
+- [Cobblemon Move Tutor](https://modrinth.com/project/cobblemon-move-tutor) `1.7.0`
+- [Cobblemon Poke Power](https://modrinth.com/project/cobblemon-poke-power) `1.4.2`
 - [Cobblemon PokeNav](https://modrinth.com/project/cobblemon-pokenav) `2.4.2`
-- [Cobblemon Pokestops](https://modrinth.com/project/cobblemon-pokestops) `1.11.0`
-- [Cobblemon Raid Dens](https://modrinth.com/project/cobblemonraiddens) `0.13.2+1.21.1`
-- [Cobblemon Tablet](https://modrinth.com/project/cobblemon-tablet) `1.4.0`
-- [Cobblemon Tim Core](https://modrinth.com/project/cobblemon-tim-core) `1.8.1-neoforge-1.33.2`
-- [Cobblemon Torchmaster Fix](https://modrinth.com/project/cobblemon-torchmaster-fix) `1.4.0`
-- [Cobblemon: Mega Showdown](https://modrinth.com/project/cobblemon-mega-showdown) `1.2.0+1.8.1+1.21.1-release`
-- [CobbleSafari](https://modrinth.com/project/cobblesafari) `0.3.5-fix`
-- [Cobbreeding](https://modrinth.com/project/cobbreeding) `2.4.0`
+- [Cobblemon Pokestops](https://modrinth.com/project/cobblemon-pokestops) `1.12.0`
+- [Cobblemon Raid Dens](https://modrinth.com/project/cobblemonraiddens) `0.14.3+1.21.1`
+- [Cobblemon Tablet](https://modrinth.com/project/cobblemon-tablet) `1.5.0`
+- [Cobblemon Tim Core](https://modrinth.com/project/cobblemon-tim-core) `1.8.4-neoforge-1.38.0`
+- [Cobblemon Torchmaster Fix](https://modrinth.com/project/cobblemon-torchmaster-fix) `1.5.0`
+- [Cobblemon: Mega Showdown](https://modrinth.com/project/cobblemon-mega-showdown) `1.3.3+1.8.4+1.21.1-release`
+- [CobbleSafari](https://modrinth.com/project/cobblesafari) `0.4.1`
+- [Cobbreeding](https://modrinth.com/project/cobbreeding) `2.4.1`
 - [Colorwheel](https://modrinth.com/project/colorwheel) `1.2.9+mc1.21.1`
 - [Colorwheel Patcher](https://modrinth.com/project/colorwheel-patcher) `1.0.5+mc1.21.1`
 - [Comforts](https://modrinth.com/project/comforts) `9.0.5+1.21.1`
@@ -75,7 +76,7 @@
 - [Create: Design n' Decor](https://modrinth.com/project/create-design-n-decor) `2.2b`
 - [Create: Dragons Plus](https://modrinth.com/project/create-dragons-plus) `1.11.9`
 - [Create: Dreams & Desires](https://modrinth.com/project/create-dreams-and-desires) `2.3a-BETA`
-- [Create: Encapsulated](https://modrinth.com/project/create-encapsulated) `1.1.2`
+- [Create: Encapsulated](https://modrinth.com/project/create-encapsulated) `1.1.3`
 - [Create: Enchantment Industry](https://modrinth.com/project/create-enchantment-industry) `2.5.4`
 - [Create: Extra Gauges](https://modrinth.com/project/extra-gauges) `2.1.3`
 - [Create: Hypertubes](https://modrinth.com/project/hypertube) `0.6.0`
@@ -86,12 +87,12 @@
 - [Create: Threaded Trains](https://modrinth.com/project/create-threaded-trains) `1.21.1-1.0.0`
 - [Create: Train Track Rail Grinding](https://modrinth.com/project/create-rail-grinding) `1.2.2+mc1.21.1`
 - [Create: Who Touched My Train](https://modrinth.com/project/create-who-touched-my-train) `1.4.0-Create6.0-beta`
-- [Create: World of Colors](https://modrinth.com/project/create-world-of-colors) `1.3`
+- [Create: World of Colors](https://modrinth.com/project/create-world-of-colors) `1.4.2`
 - [Curios API](https://modrinth.com/project/curios) `9.5.1+1.21.1`
-- [Custom Gateways](https://modrinth.com/project/custom-gateways) `1.1.0`
+- [Custom Gateways](https://modrinth.com/project/custom-gateways) `1.2.0`
 - [Data Anchor](https://modrinth.com/project/data-anchor) `2.0.0.17-neoforge`
 - [Default Options](https://modrinth.com/project/default-options) `21.1.8+neoforge-1.21.1`
-- [Default Server Listings](https://modrinth.com/project/default-server-listings) `1.2.0`
+- [Default Server Listings](https://modrinth.com/project/default-server-listings) `1.3.0`
 - [Easy Piglins](https://modrinth.com/project/easy-piglins) `neoforge-1.21.1-1.1.0`
 - [Easy Villagers](https://modrinth.com/project/easy-villagers) `neoforge-1.21.1-1.1.42`
 - [ElevatorMod](https://modrinth.com/project/elevatormod) `neoforge-1.21.1-1.11.4`
@@ -146,10 +147,10 @@
 - [Macaw's Stairs](https://modrinth.com/project/macaws-stairs) `1.0.2`
 - [Macaw's Trapdoors](https://modrinth.com/project/macaws-trapdoors) `1.1.5`
 - [Macaw's Windows](https://modrinth.com/project/macaws-windows) `2.4.2`
-- [Matthiesen Core](https://modrinth.com/project/matthiesen-core) `1.3.5`
+- [Matthiesen Core](https://modrinth.com/project/matthiesen-core) `2.0.2`
 - [Melody](https://modrinth.com/project/melody) `1.0.10-1.21-neoforge`
 - [Monsters in the Closet](https://modrinth.com/project/monsters-in-the-closet) `1.0.3+1.21-neo`
-- [MoreCobblemonTweaks](https://modrinth.com/project/more-cobblemon-tweaks) `1.3.5-neoforge`
+- [MoreCobblemonTweaks](https://modrinth.com/project/more-cobblemon-tweaks) `1.3.6-neoforge`
 - [Nature's Compass](https://modrinth.com/project/natures-compass) `1.21.1-3.4.0-neoforge`
 - [NetherPortalFix](https://modrinth.com/project/netherportalfix) `21.1.1+neoforge-1.21.1`
 - [No Chat Reports](https://modrinth.com/project/no-chat-reports) `NeoForge-1.21.1-v2.9.1`

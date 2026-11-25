@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "vADO40xp",
       "slug": "catch-rate-display",
-      "versionId": "65ymGVnQ",
-      "versionNumber": "2.12.3+neoforge",
-      "filename": "catchrate-display-neoforge-2.12.3.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/vADO40xp/versions/65ymGVnQ/catchrate-display-neoforge-2.12.3.jar",
-      "sha1": "b8d3b7447c02e2941e838d72ce4b46743eb9bde3",
-      "sha512": "a6ffdc55d2b35f268ae7a7ca4665450af72d7580c97860759238cfa3c16bf2119f8bc660081a365afc6e119442a228a0fde5263ff756955b36a2dcadabc4fd79",
-      "fileSize": 294851
+      "versionId": "Ky36URwk",
+      "versionNumber": "2.12.4+neoforge",
+      "filename": "catchrate-display-neoforge-2.12.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vADO40xp/versions/Ky36URwk/catchrate-display-neoforge-2.12.4.jar",
+      "sha1": "24fa8f205318b9b1ab948ba78313af36ce2b951a",
+      "sha512": "bd505b3cd604f9d970c632d62eb04636f40df294c80ece310a144fe739ae43b329b91385df1a83ce3561d7a0709889e41a0eaa5d5a7df7d901d75ba0c2673211",
+      "fileSize": 306531
     }
   },
   "dependents": [],

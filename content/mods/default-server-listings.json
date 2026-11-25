@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "rtEHQWtQ",
       "slug": "default-server-listings",
-      "versionId": "sTf1kmzt",
-      "versionNumber": "1.2.0",
-      "filename": "default-server-listings-neoforge-1.2.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/rtEHQWtQ/versions/sTf1kmzt/default-server-listings-neoforge-1.2.0.jar",
-      "sha1": "83ba2669f6ef52ad3b6e86d7ff130a05d3ad6c66",
-      "sha512": "57428696fbd8a5c7234c4260d057704b2854b72031fb1f73d0423ece7243cae08f4ca66fae466fb7495e8445324811c35c462ee8b4307ea973c919f47527097c",
-      "fileSize": 30607
+      "versionId": "5B6lJwWi",
+      "versionNumber": "1.3.0",
+      "filename": "default-server-listings-neoforge-1.3.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/rtEHQWtQ/versions/5B6lJwWi/default-server-listings-neoforge-1.3.0.jar",
+      "sha1": "ed5bcb165f69c191457392a2fad2801b3a655f26",
+      "sha512": "9e6883b2d3a77ae1bc6d737bf20cfc68572738d945b51612de1d7e496f4ae1deb2b416851c3b72724abc90e366c3276cdaf3189629cde9b11f39817070db1097",
+      "fileSize": 30645
     }
   },
   "dependents": [],

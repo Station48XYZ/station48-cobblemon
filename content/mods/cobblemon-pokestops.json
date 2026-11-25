@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "3clcaaoH",
       "slug": "cobblemon-pokestops",
-      "versionId": "vGfBxyNX",
-      "versionNumber": "1.11.0",
-      "filename": "cobblemon-pokestops-neoforge-1.11.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/3clcaaoH/versions/vGfBxyNX/cobblemon-pokestops-neoforge-1.11.0.jar",
-      "sha1": "c6e87dc70f988364e508bb5b6dee9f8e16d327da",
-      "sha512": "618678771c4f8bed602ccbec82dd9dc947c4644abd44c39a03a3c9a088eb8eafda23ee5c68bdc2f26cb51439baa30500ef4f27506537f345aacfcdaccb39bc97",
-      "fileSize": 420807
+      "versionId": "HmKY3zL4",
+      "versionNumber": "1.12.0",
+      "filename": "cobblemon-pokestops-neoforge-1.12.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3clcaaoH/versions/HmKY3zL4/cobblemon-pokestops-neoforge-1.12.0.jar",
+      "sha1": "954da04d79dab1c85f61e6383c1c9f59c818a193",
+      "sha512": "db2e79d5073120234bbb11c95e569f830f02946dcaa1dcbe220b3ce202a14d9bdd31b242963dcf33dcdf996a2305be2cbdde6c4756e5791a52c235393bbe4f95",
+      "fileSize": 420657
     }
   },
   "dependents": [],
