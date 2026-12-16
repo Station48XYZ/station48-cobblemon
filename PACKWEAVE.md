@@ -10,7 +10,6 @@
 - [Accessories Compatibility Layer](https://modrinth.com/project/accessories-compat-layer) `0.1.12`
 - [AddonsLib](https://modrinth.com/project/addonslib) `1.21.1-1.14`
 - [Advanced Loot Info (ALI)](https://modrinth.com/project/advanced-loot-info) `1.21.1-1.12.0`
-- [AllTheMons x Mega Showdown](https://modrinth.com/project/allthemons-x-mega-showdown-legacy) `v5.0`
 - [Almanac](https://modrinth.com/project/almanac) `1.5.2`
 - [Ambient Environment](https://modrinth.com/project/ambient-environment) `18.0.0.2`
 - [AppleSkin](https://modrinth.com/project/appleskin) `3.0.9+mc1.21`
@@ -46,6 +45,7 @@
 - [Cobblemon Tablet](https://modrinth.com/project/cobblemon-tablet) `1.5.0`
 - [Cobblemon Tim Core](https://modrinth.com/project/cobblemon-tim-core) `1.8.4-neoforge-1.38.0`
 - [Cobblemon Torchmaster Fix](https://modrinth.com/project/cobblemon-torchmaster-fix) `1.5.0`
+- [Cobblemon: AllTheMons x Mega Showdown](https://modrinth.com/project/allthemons-x-mega-showdown-legacy) `v5.0`
 - [Cobblemon: Mega Showdown](https://modrinth.com/project/cobblemon-mega-showdown) `1.3.3+1.8.4+1.21.1-release`
 - [CobbleSafari](https://modrinth.com/project/cobblesafari) `0.4.1`
 - [Cobbreeding](https://modrinth.com/project/cobbreeding) `2.4.1`

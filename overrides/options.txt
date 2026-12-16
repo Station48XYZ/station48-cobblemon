@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","file/ATM x MSD [v4.0].zip","file/AZOTH_Xaeros_Icons_1.8.zip","file/Cobblemon Interface Modded v1.9.4.zip","file/Cobblemon Interface v1.6.0.zip","file/Tom\u0027s Cobblemoned.zip","coloredeggs","mod/cobblemon:resourcepacks/gyaradosjump","mod/cobblemon:resourcepacks/regionbiasforms","mod/cobblemon:resourcepacks/uniqueshinyforms","mod/mega_showdown:resourcepacks/gyaradosjumpingmega","mod/mega_showdown:resourcepacks/regionbiasmsd"]
+resourcePacks:["vanilla","mod_resources","file/Cobblemon Interface Modded v1.9.4.zip","file/Cobblemon Interface v1.6.0.zip","file/Tom\u0027s Cobblemoned.zip","coloredeggs","mod/cobblemon:resourcepacks/gyaradosjump","mod/cobblemon:resourcepacks/regionbiasforms","mod/cobblemon:resourcepacks/uniqueshinyforms","mod/mega_showdown:resourcepacks/gyaradosjumpingmega","mod/mega_showdown:resourcepacks/regionbiasmsd","mod/cobblemonraiddens:raiddenscreatecompat","mod/cobblemonraiddens:msdadvancements","file/AZOTH_Xaeros_Icons_Cobblemon-1.8.3.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -233,11 +233,11 @@ key_key.cobblesafari.objectives_hud_toggle:key.keyboard.o
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_railways.keyinfo.bogey_menu:key.keyboard.left.alt
 key_railways.keyinfo.cycle_menu:key.keyboard.left.alt
 key_key.catchrate.toggle_hud:key.keyboard.k

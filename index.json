@@ -18,11 +18,11 @@
     },
     {
       "path": "content/mods/allthemons-x-mega-showdown-legacy.json",
-      "sha1": "0ae70765d00f8c31a73cbf0af087cd8ed06aa110"
+      "sha1": "048fd2a2ea85c62e934793383d6adeeca98e108f"
     },
     {
       "path": "content/mods/almanac.json",
-      "sha1": "981feb8d496919d4f33e977c1b2665fb97fd502d"
+      "sha1": "8cb05d34b5dfbd5003e243269310fc6998078502"
     },
     {
       "path": "content/mods/ambient-environment.json",
@@ -498,7 +498,7 @@
     },
     {
       "path": "content/mods/lmd.json",
-      "sha1": "92453c9cf6024638e8e4d582df1f9e88b19bd0e5"
+      "sha1": "2f5ef1455957ca810964269e7d3c49ef2c65957d"
     },
     {
       "path": "content/mods/lootr.json",
@@ -846,7 +846,7 @@
     },
     {
       "path": "overrides/config/xaero/minimap/client.cfg",
-      "sha1": "a18a4a75d6f033c35ecde56c14306760715a3a19"
+      "sha1": "883ed6df06d9fa5f13f3cadddac55d7d9ae39c15"
     },
     {
       "path": "overrides/config/xaero/minimap/common.cfg",
@@ -878,7 +878,7 @@
     },
     {
       "path": "overrides/config/xaero/world-map/client.cfg",
-      "sha1": "27b70648a1bccd0561ae94c0a1a978f283893dea"
+      "sha1": "20d9dd1d0c166432f0cc2f47aab4c2ec7ce881f0"
     },
     {
       "path": "overrides/config/xaero/world-map/common.cfg",
@@ -918,7 +918,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "4ea67852eb11502ee34338fbbc37ab8a12f5d76d"
+      "sha1": "d88a4d287849651b10cafdf3a0d402f449c12c8f"
     }
   ]
 }
