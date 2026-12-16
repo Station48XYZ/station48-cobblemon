@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "SvN6UGeF",
       "slug": "immersive-furniture",
-      "versionId": "qXtpNEFr",
-      "versionNumber": "0.3.3+1.21.1",
-      "filename": "immersive_furniture-neoforge-0.3.3+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/SvN6UGeF/versions/qXtpNEFr/immersive_furniture-neoforge-0.3.3%2B1.21.1.jar",
-      "sha1": "cd595ea729f0b55a09568c2ebcdb1ad2d6c16c53",
-      "sha512": "03ae8709ee286895cb46e7ee8585189a07b14a0b4aa5d88baa1e98eabfb2a9d4b9a9419146952eb7150d67391d5eda7f3777b2cc3aef827f2a12c2c731fee63d",
-      "fileSize": 1018042
+      "versionId": "iPF8j9Wj",
+      "versionNumber": "0.5.0+1.21.1",
+      "filename": "immersive_furniture-neoforge-0.5.0+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/SvN6UGeF/versions/iPF8j9Wj/immersive_furniture-neoforge-0.5.0%2B1.21.1.jar",
+      "sha1": "c9daf4c065d53bd3555e82297b84cd415c6d7456",
+      "sha512": "6ef8b664874057d7d847607c32efb3df5d2708679511439f1f530d92f1fede088eb664ac2fcadb52d4a67549fe3b33e022c6a7c9247a9c8d291ae4e55ea6cf63",
+      "fileSize": 1100382
     }
   },
   "dependents": [],

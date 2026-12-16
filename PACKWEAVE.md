@@ -14,7 +14,7 @@
 - [Ambient Environment](https://modrinth.com/project/ambient-environment) `18.0.0.2`
 - [AppleSkin](https://modrinth.com/project/appleskin) `3.0.9+mc1.21`
 - [Architectury API](https://modrinth.com/project/architectury-api) `13.0.11+neoforge`
-- [Asymmetric Battles API](https://modrinth.com/project/asymmetric-battles-api) `1.4.2+1.21.1`
+- [Asymmetric Battles API](https://modrinth.com/project/asymmetric-battles-api) `1.5.5+1.21.1`
 - [Azimuth API](https://modrinth.com/project/azimuth-api) `1.4.9`
 - [AZOTH Cobblemon Minimap Icons](https://modrinth.com/project/azoth-cobblemon-minimap-icons) `1.8.3-X`
 - [Bad Wither No Cookie - Reloaded](https://modrinth.com/project/bad-wither-no-cookie) `3.20.4`
@@ -31,17 +31,17 @@
 - [Cobblemon](https://modrinth.com/project/cobblemon) `1.8.4NF`
 - [Cobblemon Breathers](https://modrinth.com/project/cobblemon-breathers) `1.7.0`
 - [Cobblemon Capture XP](https://modrinth.com/project/cobblemon-capture-xp) `1.8.4-neoforge-1.3.0`
-- [Cobblemon Catch Rate Display](https://modrinth.com/project/catch-rate-display) `2.12.4+neoforge`
+- [Cobblemon Catch Rate Display](https://modrinth.com/project/catch-rate-display) `2.12.11+neoforge`
 - [Cobblemon Escape Rope](https://modrinth.com/project/cobblemon-escape-rope) `1.7.0`
 - [Cobblemon Firework Capsules](https://modrinth.com/project/cobblemon-firework-capsules) `2.2.0+1.21.1`
 - [Cobblemon Integrations](https://modrinth.com/project/cobblemon-integrations) `1.1.8`
 - [Cobblemon Interface](https://modrinth.com/project/cobblemon-interface) `1.6.0`
 - [Cobblemon Interface: Modded](https://modrinth.com/project/cobblemon-interface-modded) `1.9.4`
 - [Cobblemon Move Tutor](https://modrinth.com/project/cobblemon-move-tutor) `1.7.0`
-- [Cobblemon Poke Power](https://modrinth.com/project/cobblemon-poke-power) `1.4.2`
-- [Cobblemon PokeNav](https://modrinth.com/project/cobblemon-pokenav) `2.4.2`
+- [Cobblemon Poke Power](https://modrinth.com/project/cobblemon-poke-power) `1.4.3`
+- [Cobblemon PokeNav](https://modrinth.com/project/cobblemon-pokenav) `2.4.4`
 - [Cobblemon Pokestops](https://modrinth.com/project/cobblemon-pokestops) `1.12.0`
-- [Cobblemon Raid Dens](https://modrinth.com/project/cobblemonraiddens) `0.14.3+1.21.1`
+- [Cobblemon Raid Dens](https://modrinth.com/project/cobblemonraiddens) `0.14.6+1.21.1`
 - [Cobblemon Tablet](https://modrinth.com/project/cobblemon-tablet) `1.5.0`
 - [Cobblemon Tim Core](https://modrinth.com/project/cobblemon-tim-core) `1.8.4-neoforge-1.38.0`
 - [Cobblemon Torchmaster Fix](https://modrinth.com/project/cobblemon-torchmaster-fix) `1.5.0`
@@ -76,7 +76,7 @@
 - [Create: Design n' Decor](https://modrinth.com/project/create-design-n-decor) `2.2b`
 - [Create: Dragons Plus](https://modrinth.com/project/create-dragons-plus) `1.11.9`
 - [Create: Dreams & Desires](https://modrinth.com/project/create-dreams-and-desires) `2.3a-BETA`
-- [Create: Encapsulated](https://modrinth.com/project/create-encapsulated) `1.1.3`
+- [Create: Encapsulated](https://modrinth.com/project/create-encapsulated) `1.2.3`
 - [Create: Enchantment Industry](https://modrinth.com/project/create-enchantment-industry) `2.5.4`
 - [Create: Extra Gauges](https://modrinth.com/project/extra-gauges) `2.1.3`
 - [Create: Hypertubes](https://modrinth.com/project/hypertube) `0.6.0`
@@ -117,7 +117,7 @@
 - [Geckolib](https://modrinth.com/project/geckolib) `4.9.3`
 - [GlitchCore](https://modrinth.com/project/glitchcore) `2.1.0.2`
 - [Handcrafted](https://modrinth.com/project/handcrafted) `4.0.3`
-- [Immersive Furniture](https://modrinth.com/project/immersive-furniture) `0.3.3+1.21.1`
+- [Immersive Furniture](https://modrinth.com/project/immersive-furniture) `0.5.0+1.21.1`
 - [InvMove](https://modrinth.com/project/invmove) `0.9.3+1.21.1-neoforge`
 - [InvMoveCompats](https://modrinth.com/project/invmovecompats) `0.5.0+1.21.8-neoforge`
 - [Iris Shaders](https://modrinth.com/project/iris) `1.8.14-beta.1+1.21.1-neoforge`

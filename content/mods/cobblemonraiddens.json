@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "GebWh45l",
       "slug": "cobblemonraiddens",
-      "versionId": "PgkogCEf",
-      "versionNumber": "0.14.3+1.21.1",
-      "filename": "cobblemonraiddens-neoforge-0.14.3+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/GebWh45l/versions/PgkogCEf/cobblemonraiddens-neoforge-0.14.3%2B1.21.1.jar",
-      "sha1": "50b2c3d5641e40684a971a79205417560ed785b8",
-      "sha512": "ddaea2c85dd63fd23d9843555e7a1580007d2179de3caa5a0583581c46faed7a2e366de340c863c3a21e26f09d5790b70e1e36c409462213ff9269a55be2dcb6",
-      "fileSize": 2968716
+      "versionId": "9cI6nT0B",
+      "versionNumber": "0.14.6+1.21.1",
+      "filename": "cobblemonraiddens-neoforge-0.14.6+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/GebWh45l/versions/9cI6nT0B/cobblemonraiddens-neoforge-0.14.6%2B1.21.1.jar",
+      "sha1": "4048d2ab56baa93934d89979a2d6114614ec5f23",
+      "sha512": "1d350d4bae0ad8ad130144ba387ed03dfec4d18afe352605842610ade0988c1ef21ef999556982d763ff77c9e863255697ee50618f0c34a182605186c3cb499d",
+      "fileSize": 3011221
     }
   },
   "dependents": [],

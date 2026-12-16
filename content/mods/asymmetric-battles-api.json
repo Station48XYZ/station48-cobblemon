@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "sI88vVWl",
       "slug": "asymmetric-battles-api",
-      "versionId": "1Rmyutsx",
-      "versionNumber": "1.4.2+1.21.1",
-      "filename": "asymmetricbattles-neoforge-1.4.2+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/sI88vVWl/versions/1Rmyutsx/asymmetricbattles-neoforge-1.4.2%2B1.21.1.jar",
-      "sha1": "1ca4bfd82f6af3a9500bbe11329d80db22d3661b",
-      "sha512": "eba5dc3ef4b5f6067b1b81ee80ba7cb175b91b147302ddf5fa46fb49ea9c1672d70bc59992d17e08f378184ba1c893f8911e473cc75cab45806a8c3325a44d8b",
-      "fileSize": 1347403
+      "versionId": "e6Siqamh",
+      "versionNumber": "1.5.5+1.21.1",
+      "filename": "asymmetricbattles-neoforge-1.5.5+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/sI88vVWl/versions/e6Siqamh/asymmetricbattles-neoforge-1.5.5%2B1.21.1.jar",
+      "sha1": "30b17b082ad35558f191bf04d5dff6b1b4c0c48c",
+      "sha512": "3357e23d271882145a49858c9035ae9193c8a73aa2fd2d27ea332c4e06e81d3ccf3209b9f3fe8b525283ed8792c7d32cbbfae469724f514bba4551c552d9f0c8",
+      "fileSize": 1421375
     }
   },
   "dependents": [

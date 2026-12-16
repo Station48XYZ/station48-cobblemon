@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "lIn7oRFm",
       "slug": "cobblemon-poke-power",
-      "versionId": "Sg1fkgZb",
-      "versionNumber": "1.4.2",
-      "filename": "poke-power-neoforge-1.4.2.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/lIn7oRFm/versions/Sg1fkgZb/poke-power-neoforge-1.4.2.jar",
-      "sha1": "f3e5c56bcf41030d2c03f756ed883bf25376aa09",
-      "sha512": "c095fa521b476bff31dd87863a206b44c1725b347cf932ca01a2c2d38f65530f86ff293735575fb6acac61e50972e5ae9e396cd55915997d4ab59880a04d0461",
-      "fileSize": 127301
+      "versionId": "YplPX6Sf",
+      "versionNumber": "1.4.3",
+      "filename": "poke-power-neoforge-1.4.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/lIn7oRFm/versions/YplPX6Sf/poke-power-neoforge-1.4.3.jar",
+      "sha1": "128805437e25561cb6c88750883b3be0674586a8",
+      "sha512": "45641be9b3a3c08ea7e734e4d600bc10af8ad795c577048257715249175f4587a4cb8e8657ca24586fbb250af99faf8397aeff3e9ada4d0df558577524ea898f",
+      "fileSize": 132866
     }
   },
   "dependents": [],

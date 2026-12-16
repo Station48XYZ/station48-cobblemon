@@ -38,7 +38,7 @@
     },
     {
       "path": "content/mods/asymmetric-battles-api.json",
-      "sha1": "cd0618ffb3417fa3185fb22867972ea8d01fea9f"
+      "sha1": "f8e5a5b4977d4ae68db69e4729a3417f0d1a1735"
     },
     {
       "path": "content/mods/azimuth-api.json",
@@ -86,7 +86,7 @@
     },
     {
       "path": "content/mods/catch-rate-display.json",
-      "sha1": "9b0fa71900da032510e91553a6f0e1c6655ca2e5"
+      "sha1": "e468ecea07a5f5d24d3e0255a82d1e12271b0ddb"
     },
     {
       "path": "content/mods/chefs-delight.json",
@@ -130,11 +130,11 @@
     },
     {
       "path": "content/mods/cobblemon-poke-power.json",
-      "sha1": "35ebb95ce191b0a85b2daf2fd9579f7cef804882"
+      "sha1": "9f3daee617d20d6369a42af87fef451547f13f03"
     },
     {
       "path": "content/mods/cobblemon-pokenav.json",
-      "sha1": "8c4bba7d6900d7f4d294ec093577998e7bbcb31c"
+      "sha1": "8a0d57754024a728a6320cc55f8772764e867ccc"
     },
     {
       "path": "content/mods/cobblemon-pokestops.json",
@@ -158,7 +158,7 @@
     },
     {
       "path": "content/mods/cobblemonraiddens.json",
-      "sha1": "f8ba53aea6d40ce23097b52209547e3602de47d7"
+      "sha1": "8cc9c3ddb48d47183150ea8789b025b445367008"
     },
     {
       "path": "content/mods/cobblesafari.json",
@@ -242,7 +242,7 @@
     },
     {
       "path": "content/mods/create-encapsulated.json",
-      "sha1": "c73d2ff21b352ff74a85284be8f6f318c252abbc"
+      "sha1": "9c74c059b49eebc2cd6b342233dcccdfc827d1b9"
     },
     {
       "path": "content/mods/create-enchantment-industry.json",
@@ -434,7 +434,7 @@
     },
     {
       "path": "content/mods/immersive-furniture.json",
-      "sha1": "e78f1deeb604db5cba76311303c13af639c4de21"
+      "sha1": "167579f22c4c25b7ad1a724d0eda244ca18c1ec7"
     },
     {
       "path": "content/mods/interiors.json",
@@ -918,7 +918,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "d88a4d287849651b10cafdf3a0d402f449c12c8f"
+      "sha1": "b46be7e4f60bdc9d5b6b41fbc0f781127c8a72d0"
     }
   ]
 }
