@@ -1,6 +1,6 @@
 {
   "name": "Cobblemon Tim Core",
-  "side": "auto",
+  "side": "both",
   "explicit": true,
   "disabled": false,
   "preferred": "modrinth",
@@ -20,6 +20,6 @@
   "dependents": [
     "LBl4Qguc"
   ],
-  "clientSide": "unsupported",
+  "clientSide": "required",
   "serverSide": "required"
 }

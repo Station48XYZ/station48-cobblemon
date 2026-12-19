@@ -1,6 +1,6 @@
 # Station48 Cobblemon 2.0.0
 
-**Minecraft 1.21.1 · NeoForge 21.1.262**, 198 mods, 4 resource packs, 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.262**, 199 mods, 4 resource packs, 1 shader
 
 ## Contents
 
@@ -176,6 +176,7 @@
 - [Resourceful Lib](https://modrinth.com/project/resourceful-lib) `3.0.12`
 - [ResourcePackCached](https://modrinth.com/project/resourcepackcached) `1.2.5`
 - [ScalableLux](https://modrinth.com/project/scalablelux) `0.3.0-alpha.0.8+1.21.1`
+- [Searchables](https://modrinth.com/project/searchables) `1.0.2`
 - [Serene Seasons](https://modrinth.com/project/serene-seasons) `10.1.0.9`
 - [Shulker Box Tooltip](https://modrinth.com/project/shulkerboxtooltip) `5.1.9+1.21.1-neoforge`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`

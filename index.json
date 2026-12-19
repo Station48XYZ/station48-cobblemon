@@ -106,7 +106,7 @@
     },
     {
       "path": "content/mods/cobblemon-capture-xp.json",
-      "sha1": "a8b1d2bc3dc10d9d4b4545503ecf6ab9397a35b9"
+      "sha1": "2256613a5e53e44132ed389bd12c206b4e9ac97f"
     },
     {
       "path": "content/mods/cobblemon-escape-rope.json",
@@ -146,11 +146,11 @@
     },
     {
       "path": "content/mods/cobblemon-tim-core.json",
-      "sha1": "da60e7af5599f94844d7899d3a7faba58f87020d"
+      "sha1": "cea1ce5fa702c8e2a8ceb492664dc487128f15b2"
     },
     {
       "path": "content/mods/cobblemon-torchmaster-fix.json",
-      "sha1": "d38761afeda107616204145665de8fe76430f684"
+      "sha1": "4efa17d873253d0b31dd600ee229740cea045dc5"
     },
     {
       "path": "content/mods/cobblemon.json",
@@ -270,7 +270,7 @@
     },
     {
       "path": "content/mods/create-threaded-trains.json",
-      "sha1": "5138183763c209e7d15cbec249b32e53034a468a"
+      "sha1": "b50d11f72d0abd7094e0cc60b5cd9c08e8cf87cf"
     },
     {
       "path": "content/mods/create-train-parts.json",
@@ -494,7 +494,7 @@
     },
     {
       "path": "content/mods/lithostitched.json",
-      "sha1": "6c9d8ad55b661e557cf9e475f41cc5316cd35f31"
+      "sha1": "ae9f8de348c54d1086f31a8d82c50f0b299455c1"
     },
     {
       "path": "content/mods/lmd.json",
@@ -578,7 +578,7 @@
     },
     {
       "path": "content/mods/netherportalfix.json",
-      "sha1": "93103117e627482da819721ba794dd1a346b13ab"
+      "sha1": "3642082e3d0a189888aa0783e8f7c68aecc841c6"
     },
     {
       "path": "content/mods/no-chat-reports.json",
@@ -671,6 +671,10 @@
     {
       "path": "content/mods/scalablelux.json",
       "sha1": "6bbe45de8f6ca53d775aa4aa60b1059e4339af8c"
+    },
+    {
+      "path": "content/mods/searchables.json",
+      "sha1": "2aaa15709916c55c4c4281f66bb02a2938c5ffa1"
     },
     {
       "path": "content/mods/serene-seasons.json",
