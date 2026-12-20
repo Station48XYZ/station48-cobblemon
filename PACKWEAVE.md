@@ -1,4 +1,4 @@
-# Station48 Cobblemon 2.0.0
+# Station48 Cobblemon
 
 **Minecraft 1.21.1 · NeoForge 21.1.262**, 199 mods, 4 resource packs, 1 shader
 
